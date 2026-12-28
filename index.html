@@ -3,8 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SortRoll — Clean up your iPhone camera roll</title>
-  <meta name="description" content="Compare similar photos, keep your favorites, and clear out screenshots and videos on your iPhone. Try 100 sorts free. No ads or photo uploads." />
+  <title>SortRoll – iPhone Photo Cleaner for Photos and Videos</title>
+  <meta name="description" content="Free up iPhone storage by reviewing large videos, old screenshots and similar photos. Try 100 sorts free. SortRoll works on your iPhone without uploading photos." />
+  <link rel="canonical" href="https://smashville615.github.io/sortroll/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SortRoll – Clean up your iPhone camera roll" />
+  <meta property="og:description" content="Start with large videos, compare similar photos and review every choice before deleting. Try 100 sorts free." />
+  <meta property="og:url" content="https://smashville615.github.io/sortroll/" />
   <style>
     :root {
       --bg: #ffffff;
@@ -60,6 +65,10 @@
       margin-bottom: 16px;
     }
     .card h2 { font-size: 1.1rem; margin: 0 0 6px; }
+    .card p + p { margin-top: 12px; }
+    .card ol { padding-left: 1.3em; margin: 12px 0 0; }
+    .card li + li { margin-top: 10px; }
+    .card a { text-decoration: underline; }
     .card p { margin: 0; color: var(--muted); }
     nav { margin-top: 40px; display: flex; gap: 20px; flex-wrap: wrap; }
     a { color: var(--accent); text-decoration: none; font-weight: 600; }
@@ -75,12 +84,12 @@
     <p class="details">100 free sorts · iPhone with iOS 17 or later</p>
 
     <div class="card">
-      <h2>Start small</h2>
+      <h2>Compare similar photos on your iPhone</h2>
       <p>Took five photos of the same moment? Zoom in to see who blinked. Keep your favorites, then tackle a few old screenshots when you have time.</p>
     </div>
 
     <div class="card">
-      <h2>You decide what goes</h2>
+      <h2>Review photos before deleting</h2>
       <p>Swipe right to keep a photo or left to set it aside. Check your choices in Review &amp; Delete before you confirm with iOS. SortRoll processes photos on your iPhone without uploading them.</p>
     </div>
 
@@ -90,10 +99,26 @@
     </div>
 
     <div class="card">
-      <h2>Which storage is full?</h2>
+      <h2>Is your iPhone storage full or is it iCloud?</h2>
       <p>Check Settings → General → iPhone Storage. If Photos takes up a lot of room, SortRoll can help you review what’s there. An iCloud or Google storage warning is about a separate account.</p>
       <p>If you use iCloud Photos, deleting a photo also removes it from iCloud and your other synced devices. <a href="https://support.apple.com/en-us/108922">How deletion works in Apple Photos</a></p>
     </div>
+
+    <section class="card" id="free-up-iphone-storage">
+      <h2>How to free up iPhone storage when Photos takes up the most space</h2>
+      <ol>
+        <li><strong>Watch your biggest videos first.</strong> Open Large Videos in SortRoll. Check for a long clip you recorded by accident or a second take you no longer need.</li>
+        <li><strong>Check your screenshots.</strong> A delivered order, an expired coupon or directions from an old trip can be easy decisions. Keep anything you might need as a record.</li>
+        <li><strong>Check the details.</strong> In Similar Photos, zoom in to see who blinked. You can keep more than one shot.</li>
+        <li><strong>Make a final pass.</strong> Open Review &amp; Delete and take out anything you want to keep before you confirm with iOS.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Why is storage still full after deleting photos?</h2>
+      <p>Apple Photos normally keeps deleted items in Recently Deleted for up to 30 days. You may not see all the space return right away. If the warning mentions iCloud, check your iCloud storage breakdown separately. Backups and other files can take up space there too.</p>
+      <p><a href="https://support.apple.com/en-us/102670">Check device and iCloud storage</a> · <a href="./support.html">Recover a deleted photo</a></p>
+    </section>
 
     <nav>
       <a href="./support.html">Support &amp; FAQ</a>
